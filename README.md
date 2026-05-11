@@ -9,7 +9,7 @@ The purpose of this lab is to analyze how legacy HTTP protocols transmit sensiti
 
 ## Execution Steps
 1. Initiate Packet Capture: Started a live network capture on the active interface using Wireshark.
-   ![Screenshot (320).png](attachment:2267cbe5-567b-4946-8aae-ee12b63d558a:9b328d70-3e13-41e1-902e-cae8d2921184.png)
+   <img width="1949" height="969" alt="image" src="https://github.com/user-attachments/assets/a9cf93d3-b4a7-4a60-8329-e52391283553" />
 3. Simulate Authentication: Navigated to the target HTTP login page via a web browser and submitted test login credentials.
 4. Isolate Traffic: Stopped the Wireshark capture and applied the following display filter to isolate the authentication submission:
    `http.request.method == POST`
